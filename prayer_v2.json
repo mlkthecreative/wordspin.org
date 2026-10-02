@@ -1,0 +1,871 @@
+{
+  "meta": {
+    "version": 2,
+    "generated": "2026-10-02",
+    "counts": {
+      "prayers": 22,
+      "jesus": 14,
+      "apostles": 14,
+      "fasting": 16
+    },
+    "categories": [
+      "praise",
+      "thanksgiving",
+      "confession",
+      "petition",
+      "intercession",
+      "lament",
+      "surrender"
+    ],
+    "notes": [
+      "Every card shares one shape (title, sub, context, ref, quoteHead, quote, afterHead, after, category) so save, modal and identity never branch on deck type.",
+      "Quotations follow the Geneva Bible (1599) in modern spelling, written from knowledge of the text — worth spot-checking.",
+      "Mark 9:29 carries a textual note: 'and fasting' is absent from the earliest manuscripts.",
+      "Fasting carries a health note on the page: speak to a doctor first where there is a medical condition, pregnancy, or a history with eating.",
+      "v2 (2 Oct 2026): why[] rewritten by MK. Items may carry an optional `quote` ({text, ref}) shown after the text, and an optional `see` reference shown as a link after that. Quotes are the 1599 Geneva Bible in modern spelling. All fields optional and additive.",
+      "v2: `mk` holds MK's personal note for the Prayer section, one string per paragraph. While it is empty, the 'A message from MK' opener is not shown at all."
+    ]
+  },
+  "decks": {
+    "prayers": [
+      {
+        "kind": "prayers",
+        "title": "Hannah's prayer",
+        "sub": "Hannah · petition",
+        "context": "At Shiloh, after years of barrenness and a rival's provocation, praying so hard only her lips moved.",
+        "ref": "1 Samuel 1:10-11",
+        "quoteHead": "The prayer",
+        "quote": "O LORD of hosts, if thou wilt look on the trouble of thine handmaid, and remember me, and not forget thine handmaid, but give unto thine handmaid a man child, then I will give him unto the LORD all the days of his life.",
+        "afterHead": "What followed",
+        "after": "The priest thought she was drunk, and she corrected him. She went away and her countenance was no more sad — before anything had changed. Samuel was born, and she kept her vow.",
+        "category": "petition"
+      },
+      {
+        "kind": "prayers",
+        "title": "A clean heart",
+        "sub": "David · confession",
+        "context": "After Nathan confronted him over Bathsheba and Uriah.",
+        "ref": "Psalm 51:1, 10",
+        "quoteHead": "The prayer",
+        "quote": "Have mercy upon me, O God, according to thy loving kindness: according to the multitude of thy compassions put away mine iniquities. Create in me a clean heart, O God, and renew a right spirit within me.",
+        "afterHead": "What followed",
+        "after": "No bargaining and no excuse. He asks for a new heart rather than a lighter sentence, and the consequences still came.",
+        "category": "confession"
+      },
+      {
+        "kind": "prayers",
+        "title": "From the belly of the fish",
+        "sub": "Jonah · lament",
+        "context": "Inside the fish, three days, after running from God and being thrown overboard.",
+        "ref": "Jonah 2:1-2",
+        "quoteHead": "The prayer",
+        "quote": "I cried in mine affliction unto the LORD, and he heard me: out of the belly of hell cried I, and thou heardest my voice.",
+        "afterHead": "What followed",
+        "after": "He was brought out on dry land and went to Nineveh. The prayer did not make him agreeable — he was angry again by the next chapter — and it was heard anyway.",
+        "category": "lament"
+      },
+      {
+        "kind": "prayers",
+        "title": "Not my will",
+        "sub": "Jesus · surrender",
+        "context": "Gethsemane, the night before the cross, sweating as it were drops of blood.",
+        "ref": "Luke 22:42",
+        "quoteHead": "The prayer",
+        "quote": "Father, if thou wilt, take away this cup from me: nevertheless not my will, but thine be done.",
+        "afterHead": "What followed",
+        "after": "The cup was not taken away. An angel came and strengthened him, and he got up and went to meet them.",
+        "category": "surrender"
+      },
+      {
+        "kind": "prayers",
+        "title": "That they all may be one",
+        "sub": "Jesus · intercession",
+        "context": "The night of his arrest, praying aloud in front of his disciples.",
+        "ref": "John 17:20-21",
+        "quoteHead": "The prayer",
+        "quote": "I pray not for these alone, but for them also which shall believe in me through their word, that they all may be one.",
+        "afterHead": "What followed",
+        "after": "The longest recorded prayer of Jesus, and most of it is for other people — including everyone who would believe after them.",
+        "category": "intercession"
+      },
+      {
+        "kind": "prayers",
+        "title": "Although the fig tree",
+        "sub": "Habakkuk · praise",
+        "context": "After asking God why he was silent, and being told to wait for an answer that would come late.",
+        "ref": "Habakkuk 3:17-18",
+        "quoteHead": "The prayer",
+        "quote": "For the fig tree shall not flourish, neither shall fruit be in the vines: yet I will rejoice in the LORD: I will joy in the God of my salvation.",
+        "afterHead": "What followed",
+        "after": "Nothing had changed. The praise is chosen in the middle of the loss, not after it.",
+        "category": "praise"
+      },
+      {
+        "kind": "prayers",
+        "title": "O Lord, hear; O Lord, forgive",
+        "sub": "Daniel · confession",
+        "context": "Babylon, reading Jeremiah and realising the seventy years were nearly done.",
+        "ref": "Daniel 9:18-19",
+        "quoteHead": "The prayer",
+        "quote": "We do not present our supplications before thee for our own righteousness, but for thy great tender mercies. O Lord, hear; O Lord, forgive.",
+        "afterHead": "What followed",
+        "after": "He confesses sins he did not personally commit, as one of the people. The answer arrived while he was still speaking.",
+        "category": "confession"
+      },
+      {
+        "kind": "prayers",
+        "title": "Lay not this sin to their charge",
+        "sub": "Stephen · intercession",
+        "context": "Being stoned, with Saul of Tarsus holding the coats.",
+        "ref": "Acts 7:60",
+        "quoteHead": "The prayer",
+        "quote": "Lord, lay not this sin to their charge.",
+        "afterHead": "What followed",
+        "after": "His last words were a prayer for his killers. One of the men in that crowd became Paul.",
+        "category": "intercession"
+      },
+      {
+        "kind": "prayers",
+        "title": "My soul magnifieth the Lord",
+        "sub": "Mary · praise",
+        "context": "Pregnant, unmarried, visiting Elizabeth in the hill country.",
+        "ref": "Luke 1:46-47",
+        "quoteHead": "The prayer",
+        "quote": "My soul magnifieth the Lord, and my spirit rejoiceth in God my Saviour.",
+        "afterHead": "What followed",
+        "after": "Sung before anything was safe. The praise comes at the start of the story, not the end of it.",
+        "category": "praise"
+      },
+      {
+        "kind": "prayers",
+        "title": "Be merciful to me a sinner",
+        "sub": "The tax collector · confession",
+        "context": "In the temple, standing far off, not lifting his eyes, beating his breast.",
+        "ref": "Luke 18:13",
+        "quoteHead": "The prayer",
+        "quote": "O God, be merciful to me a sinner.",
+        "afterHead": "What followed",
+        "after": "Seven words. Jesus said this man, not the one with the longer and truer list of good deeds, went home justified.",
+        "category": "confession"
+      },
+      {
+        "kind": "prayers",
+        "title": "Will God indeed dwell on the earth?",
+        "sub": "Solomon · intercession",
+        "context": "The dedication of the temple, before the whole assembly.",
+        "ref": "1 Kings 8:27-28",
+        "quoteHead": "The prayer",
+        "quote": "Behold, the heavens, and the heavens of heavens are not able to contain thee: how much more unable is this house that I have built? Yet have thou respect unto the prayer of thy servant.",
+        "afterHead": "What followed",
+        "after": "The most magnificent building in Israel, and the prayer begins by admitting it cannot hold him. He then prays for the foreigner who will come to it.",
+        "category": "intercession"
+      },
+      {
+        "kind": "prayers",
+        "title": "Remember how I have walked",
+        "sub": "Hezekiah · petition",
+        "context": "Told by Isaiah to set his house in order, for he would die.",
+        "ref": "2 Kings 20:2-3",
+        "quoteHead": "The prayer",
+        "quote": "I beseech thee, O LORD, remember now how I have walked before thee in truth and with a perfect heart. And Hezekiah wept sore.",
+        "afterHead": "What followed",
+        "after": "Before Isaiah had left the middle court he was sent back: fifteen more years. Those years produced Manasseh, the worst king Judah had.",
+        "category": "petition"
+      },
+      {
+        "kind": "prayers",
+        "title": "The prayer between the words",
+        "sub": "Nehemiah · petition",
+        "context": "Standing before the king, asked a question he could not afford to answer badly.",
+        "ref": "Nehemiah 2:4-5",
+        "quoteHead": "The prayer",
+        "quote": "Then I prayed to the God of heaven, and said unto the king...",
+        "afterHead": "What followed",
+        "after": "A prayer so short it fits between a question and its answer. Nothing of what he prayed is recorded — only that he did.",
+        "category": "petition"
+      },
+      {
+        "kind": "prayers",
+        "title": "Father, I thank thee",
+        "sub": "Jesus · thanksgiving",
+        "context": "At Lazarus' tomb, after the stone was rolled away and before he called him out.",
+        "ref": "John 11:41-42",
+        "quoteHead": "The prayer",
+        "quote": "Father, I thank thee because thou hast heard me. I know that thou hearest me always.",
+        "afterHead": "What followed",
+        "after": "Thanks given before the thing happened, out loud, for the sake of those standing by.",
+        "category": "thanksgiving"
+      },
+      {
+        "kind": "prayers",
+        "title": "For the saints",
+        "sub": "Paul · intercession",
+        "context": "Writing from prison to a church he loved.",
+        "ref": "Ephesians 3:14-19",
+        "quoteHead": "The prayer",
+        "quote": "That ye may be able to comprehend with all saints, what is the breadth, and length, and depth, and height; and to know the love of Christ, which passeth knowledge.",
+        "afterHead": "What followed",
+        "after": "A prisoner praying that free people might understand how much they were loved.",
+        "category": "intercession"
+      },
+      {
+        "kind": "prayers",
+        "title": "Enlarge my coast",
+        "sub": "Jabez · petition",
+        "context": "A single verse in a list of names, whose mother named him for her sorrow.",
+        "ref": "1 Chronicles 4:10",
+        "quoteHead": "The prayer",
+        "quote": "Oh that thou wouldest bless me indeed, and enlarge my coast, and that thine hand might be with me, and that thou wouldest keep me from evil, that I be not grieved.",
+        "afterHead": "What followed",
+        "after": "God granted him that which he requested. The whole of his story is the prayer.",
+        "category": "petition"
+      },
+      {
+        "kind": "prayers",
+        "title": "Why hast thou forsaken me?",
+        "sub": "Jesus · lament",
+        "context": "On the cross, about the ninth hour.",
+        "ref": "Matthew 27:46",
+        "quoteHead": "The prayer",
+        "quote": "My God, my God, why hast thou forsaken me?",
+        "afterHead": "What followed",
+        "after": "The first line of Psalm 22, prayed aloud. Lament is not a failure of faith — it was prayed by Jesus himself, in the words of the Psalms.",
+        "category": "lament"
+      },
+      {
+        "kind": "prayers",
+        "title": "Let it be known this day",
+        "sub": "Elijah · petition",
+        "context": "Mount Carmel, after the prophets of Baal had cried all day with no answer.",
+        "ref": "1 Kings 18:36-37",
+        "quoteHead": "The prayer",
+        "quote": "Hear me, O LORD, hear me, that this people may know that thou art the LORD God.",
+        "afterHead": "What followed",
+        "after": "A short prayer after their long one. Fire fell. The next day he ran for his life from one woman's threat.",
+        "category": "petition"
+      },
+      {
+        "kind": "prayers",
+        "title": "The one who came back",
+        "sub": "The Samaritan leper · thanksgiving",
+        "context": "One of ten healed on the road, who noticed on the way.",
+        "ref": "Luke 17:15-16",
+        "quoteHead": "The prayer",
+        "quote": "And one of them, when he saw that he was healed, turned back, and with a loud voice praised God, and fell on his face at his feet, giving him thanks.",
+        "afterHead": "What followed",
+        "after": "Where are the nine? Ten were healed. One said thank you, and he was the foreigner.",
+        "category": "thanksgiving"
+      },
+      {
+        "kind": "prayers",
+        "title": "How long, O LORD?",
+        "sub": "David · lament",
+        "context": "Unknown — the psalm gives no occasion, which makes it fit most.",
+        "ref": "Psalm 13:1-2",
+        "quoteHead": "The prayer",
+        "quote": "How long wilt thou forget me, O LORD, for ever? how long wilt thou hide thy face from me?",
+        "afterHead": "What followed",
+        "after": "Four times how long in two verses. By the end he says he will sing, and nothing in the psalm says the situation had changed.",
+        "category": "lament"
+      },
+      {
+        "kind": "prayers",
+        "title": "Who am I, O Lord GOD?",
+        "sub": "David · thanksgiving",
+        "context": "After being promised a house that would last for ever.",
+        "ref": "2 Samuel 7:18",
+        "quoteHead": "The prayer",
+        "quote": "Who am I, O Lord GOD, and what is mine house, that thou hast brought me hitherto?",
+        "afterHead": "What followed",
+        "after": "He had wanted to build God a house and was told no — God would build him one instead. The answer to a refused plan was gratitude.",
+        "category": "thanksgiving"
+      },
+      {
+        "kind": "prayers",
+        "title": "Three times I asked",
+        "sub": "Paul · surrender",
+        "context": "A thorn in the flesh, never identified.",
+        "ref": "2 Corinthians 12:8-9",
+        "quoteHead": "The prayer",
+        "quote": "For this thing I besought the Lord thrice, that it might depart from me. And he said unto me, My grace is sufficient for thee: for my power is made perfect through weakness.",
+        "afterHead": "What followed",
+        "after": "The answer was no. Unanswered prayer is recorded plainly in Scripture — by an apostle, about himself — and he was told why rather than given what he asked.",
+        "category": "surrender"
+      }
+    ],
+    "jesus": [
+      {
+        "kind": "jesus",
+        "title": "In secret",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Matthew 6:5-6",
+        "quoteHead": "What he said",
+        "quote": "But when thou prayest, enter into thy chamber, and when thou hast shut thy door, pray unto thy Father which is in secret, and thy Father which seeth in secret, shall reward thee openly.",
+        "afterHead": "What it means",
+        "after": "Aimed at prayer performed for an audience. The door is the point — prayer is first a private conversation, not a public display.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "Not many words",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Matthew 6:7-8",
+        "quoteHead": "What he said",
+        "quote": "When ye pray, use no vain repetitions as the heathen: for they think to be heard for their much babbling. Your Father knoweth whereof ye have need, before ye ask of him.",
+        "afterHead": "What it means",
+        "after": "Length and repetition do not earn a hearing. Jesus gives the reason: the one you are speaking to already knows.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "After this manner",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Matthew 6:9-13",
+        "quoteHead": "What he said",
+        "quote": "After this manner therefore pray ye, Our Father which art in heaven, hallowed be thy Name.",
+        "afterHead": "What it means",
+        "after": "Given as a pattern, not only a text: praise, his kingdom, daily need, forgiveness asked and given, protection. The order puts God before the list.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "Forgive when you stand praying",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Mark 11:25",
+        "quoteHead": "What he said",
+        "quote": "And when ye shall stand, and pray, forgive, if ye have any thing against any man, that your Father also which is in heaven, may forgive you your trespasses.",
+        "afterHead": "What it means",
+        "after": "Prayer and unforgiveness are treated as incompatible. Jesus ties the two together in the same breath every time he teaches on it.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "The friend at midnight",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Luke 11:5-8",
+        "quoteHead": "What he said",
+        "quote": "Though he would not rise and give him, because he is his friend, yet doubtless because of his importunity he would rise, and give him as much as he needed.",
+        "afterHead": "What it means",
+        "after": "Importunity means shameless persistence. Jesus tells a story about pestering someone, and approves of it.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "Ask, seek, knock",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Luke 11:9-13",
+        "quoteHead": "What he said",
+        "quote": "Ask, and it shall be given you: seek, and ye shall find: knock, and it shall be opened unto you.",
+        "afterHead": "What it means",
+        "after": "Three verbs, each more active than the last. Followed at once by the comparison with a father who would not give a stone for bread.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "Always pray, and not faint",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Luke 18:1-8",
+        "quoteHead": "What he said",
+        "quote": "And he spake also a parable unto them, to this end, that they ought always to pray, and not to wax faint.",
+        "afterHead": "What it means",
+        "after": "The unjust judge gives in only to be left alone. The parable's purpose is stated before it starts: do not give up.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "Two men went up to pray",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Luke 18:9-14",
+        "quoteHead": "What he said",
+        "quote": "For every man that exalteth himself, shall be brought low, and he that humbleth himself, shall be exalted.",
+        "afterHead": "What it means",
+        "after": "Everything the Pharisee said about himself was true. The problem was the comparison, and who he was actually addressing.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "Believe that ye shall have it",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Mark 11:24",
+        "quoteHead": "What he said",
+        "quote": "Therefore I say unto you, whatsoever ye desire when ye pray, believe that ye shall have it, and it shall be done unto you.",
+        "afterHead": "What it means",
+        "after": "Said beside a withered fig tree, and followed in the very next verse by the command to forgive. Faith and forgiveness are taught as a pair.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "Two or three",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Matthew 18:19-20",
+        "quoteHead": "What he said",
+        "quote": "For where two or three are gathered together in my Name, there am I in the midst of them.",
+        "afterHead": "What it means",
+        "after": "The smallest gathering counts. Prayer together is given its own promise.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "In my name",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "John 14:13-14",
+        "quoteHead": "What he said",
+        "quote": "And whatsoever ye ask in my Name, that will I do, that the Father may be glorified in the Son.",
+        "afterHead": "What it means",
+        "after": "Not a formula to append. To ask in someone's name is to ask what they would ask.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "Watch and pray",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Matthew 26:41",
+        "quoteHead": "What he said",
+        "quote": "Watch, and pray, that ye enter not into temptation: the spirit indeed is ready, but the flesh is weak.",
+        "afterHead": "What it means",
+        "after": "Said to friends who kept falling asleep. He names the weakness without scorning it, and still asks.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "Pray for them that hurt you",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Matthew 5:44",
+        "quoteHead": "What he said",
+        "quote": "Love your enemies: bless them that curse you: do good to them that hate you, and pray for them which hurt you, and persecute you.",
+        "afterHead": "What it means",
+        "after": "The hardest instruction on prayer in the Gospels, and he later did it himself from the cross.",
+        "category": ""
+      },
+      {
+        "kind": "jesus",
+        "title": "The harvest is great",
+        "sub": "Jesus",
+        "context": "",
+        "ref": "Matthew 9:37-38",
+        "quoteHead": "What he said",
+        "quote": "The harvest truly is great, but the labourers are few. Wherefore pray the Lord of the harvest, that he will send forth labourers into his harvest.",
+        "afterHead": "What it means",
+        "after": "Sometimes the prayer asked for is not for yourself at all, and not for a thing — but for people to be sent.",
+        "category": ""
+      }
+    ],
+    "apostles": [
+      {
+        "kind": "apostles",
+        "title": "Ask for wisdom",
+        "sub": "James",
+        "context": "",
+        "ref": "James 1:5-7",
+        "quoteHead": "What was written",
+        "quote": "If any of you lack wisdom, let him ask of God, which giveth to all men liberally, and reproacheth no man, and it shall be given him. But let him ask in faith, and waver not.",
+        "afterHead": "What it means",
+        "after": "Two promises: God gives generously and does not scold you for asking. The warning is against being double-minded, not against doubt honestly brought.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "Ye have not, because ye ask not",
+        "sub": "James",
+        "context": "",
+        "ref": "James 4:2-3",
+        "quoteHead": "What was written",
+        "quote": "Ye get nothing, because ye ask not. Ye ask, and receive not, because ye ask amiss, that ye might lay the same out on your pleasures.",
+        "afterHead": "What it means",
+        "after": "Two failures named side by side: not asking at all, and asking for the wrong reasons. Most people recognise at least one.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "Is any afflicted? Is any merry?",
+        "sub": "James",
+        "context": "",
+        "ref": "James 5:13",
+        "quoteHead": "What was written",
+        "quote": "Is any among you afflicted? let him pray. Is any merry? let him sing.",
+        "afterHead": "What it means",
+        "after": "Prayer for the hard days, song for the good ones. Neither mood is outside the reach of worship.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "Confess to one another",
+        "sub": "James",
+        "context": "",
+        "ref": "James 5:14-16",
+        "quoteHead": "What was written",
+        "quote": "Acknowledge your faults one to another, and pray one for another, that ye may be healed: for the prayer of a righteous man availeth much, if it be fervent.",
+        "afterHead": "What it means",
+        "after": "Healing is tied to honesty between people, not only between a person and God.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "A man subject to like passions",
+        "sub": "James",
+        "context": "",
+        "ref": "James 5:17-18",
+        "quoteHead": "What was written",
+        "quote": "Elias was a man subject to like passions as we are, and he prayed earnestly that it might not rain, and it rained not on the earth for three years and six months.",
+        "afterHead": "What it means",
+        "after": "James picks Elijah on purpose and calls him ordinary — the same man who ran and asked to die. The example of powerful prayer is someone with our weaknesses.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "Pray continually",
+        "sub": "Paul",
+        "context": "",
+        "ref": "1 Thessalonians 5:17-18",
+        "quoteHead": "What was written",
+        "quote": "Pray continually. In all things give thanks: for this is the will of God in Christ Jesus toward you.",
+        "afterHead": "What it means",
+        "after": "Not unbroken speech but an unbroken posture. Thanks is given in all things, not for all things.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "Be nothing careful",
+        "sub": "Paul",
+        "context": "",
+        "ref": "Philippians 4:6-7",
+        "quoteHead": "What was written",
+        "quote": "Be nothing careful: but in all things let your requests be shewed unto God in prayer and supplication with giving of thanks. And the peace of God which passeth all understanding, shall preserve your hearts.",
+        "afterHead": "What it means",
+        "after": "Written from prison. The promise is peace guarding the heart — not that every request will be granted.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "When we know not what to pray",
+        "sub": "Paul",
+        "context": "",
+        "ref": "Romans 8:26",
+        "quoteHead": "What was written",
+        "quote": "Likewise the Spirit also helpeth our infirmities: for we know not what to pray as we ought: but the Spirit itself maketh request for us with sighs which cannot be expressed.",
+        "afterHead": "What it means",
+        "after": "Permission to have no words. Even heaven's response to speechless sorrow is not words.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "With all manner of prayer",
+        "sub": "Paul",
+        "context": "",
+        "ref": "Ephesians 6:18",
+        "quoteHead": "What was written",
+        "quote": "And pray always with all manner prayer and supplication in the Spirit: and watch thereunto with all perseverance and supplication for all Saints.",
+        "afterHead": "What it means",
+        "after": "The last piece of the armour of God is not armour at all. It is prayer, for yourself and everyone else.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "For all men, and for kings",
+        "sub": "Paul",
+        "context": "",
+        "ref": "1 Timothy 2:1-2",
+        "quoteHead": "What was written",
+        "quote": "I exhort therefore, that first of all supplications, prayers, intercessions, and giving of thanks be made for all men: for Kings, and for all that are in authority.",
+        "afterHead": "What it means",
+        "after": "Written under Nero. Praying for rulers was never conditional on liking them.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "Cast your care",
+        "sub": "Peter",
+        "context": "",
+        "ref": "1 Peter 5:7",
+        "quoteHead": "What was written",
+        "quote": "Cast all your care on him: for he careth for you.",
+        "afterHead": "What it means",
+        "after": "The reason given is not that God is powerful, though he is. It is that he cares.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "That your prayers be not interrupted",
+        "sub": "Peter",
+        "context": "",
+        "ref": "1 Peter 3:7",
+        "quoteHead": "What was written",
+        "quote": "Likewise ye husbands, dwell with them as men of knowledge, giving honour unto the woman, as unto the weaker vessel, even as they which are heirs together of the grace of life, that your prayers be not interrupted.",
+        "afterHead": "What it means",
+        "after": "How someone treats the person closest to them is named as a hindrance to their prayers. Prayer is never only private.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "According to his will",
+        "sub": "John",
+        "context": "",
+        "ref": "1 John 5:14-15",
+        "quoteHead": "What was written",
+        "quote": "And this is the assurance that we have in him, that if we ask anything according to his will, he heareth us.",
+        "afterHead": "What it means",
+        "after": "The confidence rests on his will, not on the strength of the asking. It explains Gethsemane as much as any answered prayer.",
+        "category": ""
+      },
+      {
+        "kind": "apostles",
+        "title": "If we acknowledge our sins",
+        "sub": "John",
+        "context": "",
+        "ref": "1 John 1:9",
+        "quoteHead": "What was written",
+        "quote": "If we acknowledge our sins, he is faithful and just, to forgive us our sins, and to cleanse us from all unrighteousness.",
+        "afterHead": "What it means",
+        "after": "Faithful and just — forgiveness is described as the fair thing for God to do, not a reluctant exception.",
+        "category": ""
+      }
+    ],
+    "fasting": [
+      {
+        "kind": "fasting",
+        "title": "Forty days on the mountain",
+        "sub": "Moses · a recorded fast",
+        "context": "",
+        "ref": "Exodus 34:28",
+        "quoteHead": "The fast",
+        "quote": "He was there with the LORD forty days and forty nights, and did neither eat bread nor drink water.",
+        "afterHead": "What to notice",
+        "after": "A fast in the direct presence of God, and one no reader should imitate — it is recorded as extraordinary, not as instruction.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "If I perish, I perish",
+        "sub": "Esther · a recorded fast",
+        "context": "",
+        "ref": "Esther 4:16",
+        "quoteHead": "The fast",
+        "quote": "Fast ye for me, and eat not nor drink in three days, day nor night. I also and my maids will fast likewise, and so will I go in to the King, which is not according to the law: and if I perish, I perish.",
+        "afterHead": "What to notice",
+        "after": "A fast asked of others and shared, before an action that could cost her life. Fasting here is preparation for courage.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "No pleasant bread",
+        "sub": "Daniel · a recorded fast",
+        "context": "",
+        "ref": "Daniel 10:2-3",
+        "quoteHead": "The fast",
+        "quote": "I ate no pleasant bread, neither came flesh nor wine in my mouth, neither did I anoint myself at all, till three weeks of days were fulfilled.",
+        "afterHead": "What to notice",
+        "after": "A partial fast — plain food only, for three weeks. Fasting in Scripture was not always going without everything.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "From the greatest to the least",
+        "sub": "The people of Nineveh · a recorded fast",
+        "context": "",
+        "ref": "Jonah 3:5-10",
+        "quoteHead": "The fast",
+        "quote": "So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth from the greatest of them even to the least of them.",
+        "afterHead": "What to notice",
+        "after": "A city that did not know God fasted in repentance, and God relented. The prophet who preached to them was the one who objected.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "Not by bread only",
+        "sub": "Jesus · a recorded fast",
+        "context": "",
+        "ref": "Matthew 4:1-4",
+        "quoteHead": "The fast",
+        "quote": "And when he had fasted forty days and forty nights, he was afterward hungry. It is written, Man shall not live by bread only, but by every word that proceedeth out of the mouth of God.",
+        "afterHead": "What to notice",
+        "after": "The first temptation came through the fast itself. Hunger is not hidden in the account — it is the point where the test began.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "A right way",
+        "sub": "Ezra · a recorded fast",
+        "context": "",
+        "ref": "Ezra 8:21-23",
+        "quoteHead": "The fast",
+        "quote": "I proclaimed a fast there by the river, that we might humble ourselves before our God, and seek of him a right way for us.",
+        "afterHead": "What to notice",
+        "after": "He was ashamed to ask the king for soldiers after telling him God protects his own, so they fasted instead. Fasting before a journey, for guidance.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "We know not what to do",
+        "sub": "Jehoshaphat · a recorded fast",
+        "context": "",
+        "ref": "2 Chronicles 20:3-4, 12",
+        "quoteHead": "The fast",
+        "quote": "Jehoshaphat feared, and set himself to seek the LORD, and proclaimed a fast throughout all Judah. We know not what to do: but our eyes are toward thee.",
+        "afterHead": "What to notice",
+        "after": "A king admitting in public that he had no plan. Fear was the first thing recorded; the fast was what he did with it.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "I shall go to him",
+        "sub": "David · a recorded fast",
+        "context": "",
+        "ref": "2 Samuel 12:16-23",
+        "quoteHead": "The fast",
+        "quote": "While the child was yet alive, I fasted and wept: for I said, Who can tell whether God will have mercy on me, that the child may live? But now being dead, wherefore should I now fast? can I bring him again?",
+        "afterHead": "What to notice",
+        "after": "He fasted and the child died. Then he washed, ate, and explained himself — the Bible's plainest account of a fast that did not change the outcome, and of a man who went on anyway.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "Night and day",
+        "sub": "Anna · a recorded fast",
+        "context": "",
+        "ref": "Luke 2:37",
+        "quoteHead": "The fast",
+        "quote": "She was widow about fourscore and four years, and went not out of the Temple, but served God with fastings and prayers, night and day.",
+        "afterHead": "What to notice",
+        "after": "A lifetime rather than an event. She was there when the child was brought in.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "As they ministered and fasted",
+        "sub": "The church at Antioch · a recorded fast",
+        "context": "",
+        "ref": "Acts 13:2-3",
+        "quoteHead": "The fast",
+        "quote": "As they ministered to the Lord and fasted, the holy Ghost said, Separate me Barnabas and Saul for the work whereunto I have called them.",
+        "afterHead": "What to notice",
+        "after": "Guidance came while a group was fasting together, not an individual alone.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "The fast that I have chosen",
+        "sub": "Isaiah · on fasting",
+        "context": "",
+        "ref": "Isaiah 58:6-7",
+        "quoteHead": "What was written",
+        "quote": "Is not this the fasting that I have chosen, to loose the bands of wickedness, to take off the heavy burdens, and to let the oppressed go free? Is it not to deal thy bread to the hungry?",
+        "afterHead": "What to notice",
+        "after": "The heart of it. Going without food while mistreating people is named as no fast at all — the fast God wants is justice and generosity.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "Not to be seen of men",
+        "sub": "Jesus · on fasting",
+        "context": "",
+        "ref": "Matthew 6:16-18",
+        "quoteHead": "What was written",
+        "quote": "When ye fast, be not sad as the hypocrites: for they disfigure their faces, that they might seem unto men to fast. Anoint thine head, and wash thy face, that thou seem not unto men to fast.",
+        "afterHead": "What to notice",
+        "after": "Jesus says when, not if. And the fast is to be hidden — nobody should be able to tell.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "When the bridegroom is taken",
+        "sub": "Jesus · on fasting",
+        "context": "",
+        "ref": "Matthew 9:14-15",
+        "quoteHead": "What was written",
+        "quote": "Can the children of the marriage chamber mourn as long as the bridegroom is with them? But the days will come when the bridegroom shall be taken from them, and then shall they fast.",
+        "afterHead": "What to notice",
+        "after": "Fasting tied to longing and absence, not to earning anything.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "Did ye fast unto me?",
+        "sub": "Zechariah · on fasting",
+        "context": "",
+        "ref": "Zechariah 7:5",
+        "quoteHead": "What was written",
+        "quote": "When ye fasted and mourned in the fifth and seventh month, even these seventy years, did ye fast unto me?",
+        "afterHead": "What to notice",
+        "after": "A seventy-year habit questioned in one line. A fast can be kept faithfully and still not be for God.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "Rent your heart",
+        "sub": "Joel · on fasting",
+        "context": "",
+        "ref": "Joel 2:12-13",
+        "quoteHead": "What was written",
+        "quote": "Turn you unto me with all your heart, and with fasting, and with weeping, and with mourning. And rent your heart, and not your clothes.",
+        "afterHead": "What to notice",
+        "after": "The outward sign is not the thing. The change is meant to happen underneath.",
+        "category": ""
+      },
+      {
+        "kind": "fasting",
+        "title": "This kind",
+        "sub": "Jesus · on fasting",
+        "context": "",
+        "ref": "Mark 9:29",
+        "quoteHead": "What was written",
+        "quote": "This kind can by no other means come forth, but by prayer and fasting.",
+        "afterHead": "What to notice",
+        "after": "Worth knowing: the words and fasting are not in the earliest surviving manuscripts of Mark, and many modern versions read by prayer alone. The Geneva Bible includes them.",
+        "category": ""
+      }
+    ]
+  },
+  "why": [
+    {
+      "ref": "Mark 1:35",
+      "text": "Because Jesus did. He rose long before day and went to a solitary place to pray. The busiest and dare I say, most burdened man in the story made time to pray. What's your excuse?",
+      "quote": {
+        "text": "Who so dwelleth in the secret of the most High, shall abide in the shadow of the Almighty.",
+        "ref": "Psalm 91:1"
+      }
+    },
+    {
+      "ref": "Philippians 4:6",
+      "text": "Because we are told to bring EVERYTHING to God and reminded to thank Him for what He has done. Thanksgiving has a life changing effect on the one who is grateful- on the ones who have learned (meaning you choose) to be grateful. Thanksgiving teaches us to see the good (that which is working, no matter how little) in our lives.\nThis causes us to move in line with the Fruit of the Holy Spirit- it becomes the natural flow state of being for us when we are grateful to God- the one responsible for us in the first place!"
+    },
+    {
+      "ref": "Romans 8:26",
+      "text": "Because we are weak and often do not know what to ask, and the Spirit prays with us when words fail. God's grace and love is shown through this. His Holy Spirit steps in for you to keep you on the narrow path; the path of LIFE.",
+      "quote": {
+        "text": "Enter in at the strait gate: for it is the wide gate, and broad way that leadeth to destruction: and many there be which go in thereat. Because the gate is strait, and the way narrow that leadeth unto life, and few there be that find it.",
+        "ref": "Matthew 7:13-14"
+      }
+    },
+    {
+      "ref": "James 5:16",
+      "text": "For individual and group healing. This is a shared journey. Fellowship is EXTREMELY important. Mandatory actually! It is not JUST about you or me. We are all parts of one body- the body of Christ. When one does not work properly, it affects the whole body's functionality. We are told to confide in (to confess our sins to) each other so that we can pray for each other. We are also told that the earnest or fervent prayer of a righteous person does something good! So, do not lose faith- cover and be covered! Remember, Abraham's belief (faith) in God was what was counted as righteousness to him by God. Truly, we are merely asked to BELIEVE! All else flows from faith in God through Jesus.",
+      "quote": {
+        "text": "For as we have many members in one body, and all members have not one office, So we being many, are one body in Christ, and every one, one another's members.",
+        "ref": "Romans 12:4-5"
+      }
+    },
+    {
+      "ref": "1 Peter 5:7",
+      "text": "God cares about you. He cares about us. He would not have sent Jesus to die for us if He did not love us. He gave us a sure way to be reconnected with Him. Does that not scream \"GREATEST LOVE STORY OF ALL TIME\" ?! You can trust Him, you can give yourself to Him and know that you will never regret it.",
+      "quote": {
+        "text": "Come unto me, all ye that are weary and laden, and I will ease you. Take my yoke on you, and learn of me that I am meek and lowly in heart, and ye shall find rest unto your souls. For my yoke is easy, and my burden light.",
+        "ref": "Matthew 11:28-30"
+      },
+      "see": "John 3"
+    }
+  ],
+  "mk": []
+}
