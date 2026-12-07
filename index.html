@@ -154,6 +154,7 @@
     /* ── Base — Chrome/Brave/Firefox first ── */
     html {
       background: var(--paper);
+      font-size: 118.75%; /* whole site one step larger, everything in proportion (7 Dec) */
     }
 
     body {
@@ -323,7 +324,7 @@
     }
     .deck-card.back .ws-monogram {
       font-family: 'Playfair Display', serif;
-      font-size: 1.8rem;
+      font-size: 28.8px;
       font-style: italic;
       font-weight: 700;
       color: rgba(200,137,42,0.55);
@@ -433,8 +434,8 @@
     .deck-card.front .card-header {
       width: 100%;
       background: #c8892a;
-      padding: 0.5rem 1rem;
-      font-size: 0.55rem;
+      padding: 8px 16px;
+      font-size: 8.8px;
       letter-spacing: 0.25em;
       text-transform: uppercase;
       color: rgba(26,16,8,0.65);
@@ -443,12 +444,12 @@
     }
     .deck-card.front .card-word-text {
       font-family: 'Playfair Display', serif;
-      font-size: 1.8rem;
+      font-size: 28.8px; /* fixed: the card itself is a fixed 240px wide */
       font-style: italic;
       font-weight: 700;
       color: #1a1008;
       text-align: center;
-      padding: 0 1.2rem;
+      padding: 0 19.2px;
       flex: 1;
       display: flex;
       align-items: center;
@@ -459,22 +460,22 @@
     }
     .deck-card.front.revealed .card-word-text { opacity: 1; }
     .deck-card.front .card-rule {
-      width: calc(100% - 2.4rem);
+      width: calc(100% - 38.4px);
       height: 1px;
       background: linear-gradient(to right, transparent, var(--amber), transparent);
-      margin-bottom: 1.2rem;
+      margin-bottom: 19.2px;
     }
     .deck-card.front .card-pip-row {
       position: absolute;
       width: 100%;
       display: flex;
       justify-content: space-between;
-      padding: 0.6rem 0.8rem;
-      font-size: 0.75rem;
+      padding: 9.6px 12.8px;
+      font-size: 12px;
       color: var(--amber);
       pointer-events: none;
     }
-    .deck-card.front .card-pip-row.top { top: 2.2rem; }
+    .deck-card.front .card-pip-row.top { top: 35.2px; }
     .deck-card.front .card-pip-row.bot { bottom: 0; transform: rotate(180deg); }
 
     .spin-count {

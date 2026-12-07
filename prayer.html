@@ -61,7 +61,7 @@
       --shadow: rgba(26,16,8,0.12);
     }
 
-    html { background: var(--paper); }
+    html { background: var(--paper); font-size: 118.75%; /* whole site one step larger, everything in proportion (7 Dec) */ }
     body {
       background: var(--paper); color: var(--ink);
       font-family: 'DM Mono', monospace;
@@ -199,15 +199,15 @@
     }
     .deck-card.front .card-header {
       width: 100%; background: #c8892a;
-      padding: 0.5rem 1rem; font-size: 0.55rem;
+      padding: 8px 16px; font-size: 8.8px;
       letter-spacing: 0.25em; text-transform: uppercase;
       color: rgba(26,16,8,0.65); font-family: 'DM Mono', monospace;
       text-align: center;
     }
     .deck-card.front .card-word-text {
       font-family: 'Playfair Display', serif;
-      font-size: 1.8rem; font-style: italic; font-weight: 700;
-      color: #1a1008; text-align: center; padding: 0 0.9rem;
+      font-size: 28.8px; font-style: italic; font-weight: 700;
+      color: #1a1008; text-align: center; padding: 0 14.4px;
       flex: 1; display: flex; flex-direction: column;
       align-items: center; justify-content: center;
       opacity: 0; transition: opacity 0.3s ease 0.1s;
@@ -216,27 +216,27 @@
       overflow-wrap: normal; word-break: normal; hyphens: none;
     }
     /* Bartholomew, Nebuchadnezzar-length names step down rather than wrap */
-    .card-word-text.len-m { font-size: 1.5rem; }
-    .card-word-text.len-l { font-size: 1.25rem; }
-    .card-word-text.len-xl { font-size: 1.05rem; }
+    .card-word-text.len-m { font-size: 24px; }
+    .card-word-text.len-l { font-size: 20px; }
+    .card-word-text.len-xl { font-size: 16.8px; }
     .deck-card.front.revealed .card-word-text { opacity: 1; }
     .card-title-sm {
       display: block; font-family: 'DM Mono', monospace;
-      font-style: normal; font-size: 0.5rem; font-weight: 400;
+      font-style: normal; font-size: 8px; font-weight: 400;
       letter-spacing: 0.14em; text-transform: uppercase;
-      color: rgba(26,16,8,0.5); margin-top: 0.5rem;
+      color: rgba(26,16,8,0.5); margin-top: 8px;
     }
     .deck-card.front .card-rule {
-      width: calc(100% - 2.4rem); height: 1px;
+      width: calc(100% - 38.4px); height: 1px;
       background: linear-gradient(to right, transparent, var(--amber), transparent);
-      margin-bottom: 1.2rem;
+      margin-bottom: 19.2px;
     }
     .deck-card.front .card-pip-row {
       position: absolute; width: 100%; display: flex;
-      justify-content: space-between; padding: 0.6rem 0.8rem;
-      font-size: 0.75rem; color: var(--amber); pointer-events: none;
+      justify-content: space-between; padding: 9.6px 12.8px;
+      font-size: 12px; color: var(--amber); pointer-events: none;
     }
-    .deck-card.front .card-pip-row.top { top: 2.2rem; }
+    .deck-card.front .card-pip-row.top { top: 35.2px; }
     .deck-card.front .card-pip-row.bot { bottom: 0; transform: rotate(180deg); }
 
     .pile-aside {
