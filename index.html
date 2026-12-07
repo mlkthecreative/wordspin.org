@@ -230,7 +230,7 @@
     /* ── Four ways in ── */
     .ways {
       display: grid; grid-template-columns: 1fr; gap: 0.6rem;
-      max-width: 34rem; margin: 2.4rem auto 3.4rem; width: 100%;
+      max-width: 34rem; margin: 2.4rem auto 1rem; width: 100%;
     }
     @media (min-width: 620px) { .ways { grid-template-columns: 1fr 1fr; } }
     .way {
@@ -242,14 +242,25 @@
     .way:hover { border-color: var(--amber); transform: translateY(-2px); }
     .way-name {
       display: block; font-family: 'Playfair Display', serif;
-      font-style: italic; font-weight: 700; font-size: 1.1rem; color: var(--ink);
+      font-style: italic; font-weight: 700; font-size: 1.4rem; color: var(--ink);
     }
     .way-desc {
       display: block; font-family: 'DM Mono', monospace;
-      font-size: 0.62rem; letter-spacing: 0.06em; line-height: 1.6;
+      font-size: 0.82rem; letter-spacing: 0.04em; line-height: 1.6;
       color: var(--muted); margin-top: 0.4rem;
     }
     .way[href="#play"] { border-color: var(--amber); }
+    /* Scroll cue: tells people the page carries on below the four ways in */
+    .scroll-cue {
+      display: flex; flex-direction: column; align-items: center; gap: 0.2rem;
+      margin: 0.6rem auto 2.4rem; text-decoration: none; color: var(--amber);
+      font-family: 'DM Mono', monospace; font-size: 0.68rem; letter-spacing: 0.18em;
+      text-transform: uppercase; transition: opacity 0.4s;
+    }
+    .scroll-cue svg { width: 30px; height: 30px; animation: cueBob 1.6s ease-in-out infinite; }
+    .scroll-cue.gone { opacity: 0; pointer-events: none; }
+    @keyframes cueBob { 0%,100% { transform: translateY(0); opacity: 0.55; } 50% { transform: translateY(7px); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .scroll-cue svg { animation: none; } }
     html { scroll-behavior: smooth; }
     #play { scroll-margin-top: 1.5rem; }
 
@@ -1918,6 +1929,17 @@
       <span class="way-desc">Wallpapers and custom messages</span>
     </a>
   </nav>
+  <a class="scroll-cue" id="scrollCue" href="#play" aria-label="Scroll down for more">
+    <span>More below</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </a>
+  <script>
+  (function(){
+    var cue=document.getElementById('scrollCue'); if(!cue) return;
+    function check(){ cue.classList.toggle('gone', (window.scrollY||window.pageYOffset) > 120); }
+    window.addEventListener('scroll', check, {passive:true}); check();
+  })();
+  </script>
 
   <!-- Card Deck Shuffle -->
   <section class="deck-section" id="play">
